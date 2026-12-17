@@ -6,47 +6,98 @@
 <meta name="robots" content="noindex">
 <title>Encouragez Xavier | Harmonie Langevin</title>
 <meta name="description" content="Xavier vend des épices Poivre des Îles pour payer son voyage avec l'Harmonie Langevin. Commandez avant le 22 janvier 2027.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='12' cy='24' rx='8' ry='6' fill='%232c5545'/><path d='M18 24V3h3v21z' fill='%232c5545'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='12' cy='24' rx='8' ry='6' fill='%23e0102f'/><path d='M18 24V3h3v21z' fill='%23e0102f'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="cadre">
-  <header class="entete">
+<header class="hero">
+  <div class="cadre hero-grille">
     <div>
-      <h1>Encouragez Xavier et son harmonie</h1>
-      <p>Votre paprika date de l'an 2000 ? Ça tombe bien. Xavier vend des épices pour aller en compétition avec l'Harmonie Langevin en avril 2027. Vous sauvez votre souper, il fait son voyage, et personne n'a à vendre de chocolat.</p>
-      <p>Il y a une centaine de choix, de 4 $ à 10 $. Chaque achat fait avec son code l'aide à payer son voyage.</p>
+      <h1>Tanné des soupers qui goûtent rien ?</h1>
+      <p class="accroche">Voici Xavier ! Il vend des épices pour payer son voyage de compétition avec l'Harmonie Langevin, en avril 2027. Vous sauvez votre souper, il fait de la musique. Tout le monde gagne, sauf le chocolat.</p>
+      <a class="bouton commander" href="https://www.financement.poivredesiles.com/login" target="_blank" rel="noopener">Je sauve mon souper !</a>
+      <p class="sous-bouton">Le code de Xavier se copie tout seul. Vous le collez sur le site de Poivre des Îles.</p>
+      <p class="statut" role="status"></p>
     </div>
-    <img src="epices.webp" width="523" height="561" alt="Bouteilles et sachets d'épices Poivre des Îles">
-  </header>
+    <div class="vedette">
+      <img src="epices.webp" width="523" height="561" alt="Bouteilles et sachets d'épices Poivre des Îles">
+      <p class="eclat"><span>Dès <strong>4 $</strong> seulement !</span></p>
+    </div>
+  </div>
+</header>
 
-  <section class="fiche" aria-labelledby="titre-commander">
-    <div class="etapes">
-      <h2 id="titre-commander">Commander, c'est vite fait</h2>
-      <ol>
-        <li><strong>Touchez le bouton.</strong> Il copie le code de Xavier et ouvre le site de Poivre des Îles.</li>
-        <li><strong>Collez le code</strong> dans la case « Code Usager », puis cliquez sur « Entrer ». Laissez « Je suis Acheteur » coché.</li>
-        <li><strong>Choisissez vos épices</strong> et payez par carte de crédit.</li>
-      </ol>
+<main>
+  <section class="cadre comparer" aria-label="Avant et après les épices de Xavier">
+    <div class="avant">
+      <h2>Avant</h2>
+      <ul>
+        <li>Poulet nature. Encore.</li>
+        <li>Un paprika acheté en l'an 2000</li>
+        <li>« C'est bon, mais passe-moi donc le ketchup »</li>
+      </ul>
     </div>
-    <div class="action">
-      <p class="limite">Commandez au plus tard le <strong>22 janvier 2027</strong></p>
-      <div class="code">
-        <p id="titre-code">Code de Xavier</p>
-        <output id="code" aria-labelledby="titre-code">qEn59!R26a</output>
-      </div>
-      <a class="bouton" id="commander" href="https://www.financement.poivredesiles.com/login" target="_blank" rel="noopener">Copier le code et commander</a>
-      <p class="statut" id="statut" role="status"></p>
-      <button type="button" class="lien" id="copier">Copier seulement le code</button>
+    <div class="apres">
+      <h2>Après</h2>
+      <ul>
+        <li>Poulet portugais, shish taouk, tandoori</li>
+        <li>Un tiroir à épices qui fait des jaloux</li>
+        <li>La belle-mère redemande une assiette</li>
+      </ul>
     </div>
   </section>
 
-  <p class="livraison">Les épices seront livrées à l'école de Xavier à la fin de la campagne. Merci de mettre du piquant dans son voyage !</p>
+  <section class="attendez">
+    <div class="cadre">
+      <h2>Mais attendez, ce n'est pas tout !</h2>
+      <p>Pour chaque commande, vous recevez aussi, sans frais supplémentaires :</p>
+      <ul>
+        <li>la fierté d'aider un jeune musicien</li>
+        <li>une bonne raison d'inviter du monde à souper</li>
+        <li>absolument aucune tablette de chocolat à vendre au bureau</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cadre commande" aria-labelledby="titre-commander">
+    <div>
+      <h2 id="titre-commander">Si facile que même votre <span style="white-space:nowrap">beau-frère</span> est capable</h2>
+      <ol>
+        <li><strong>Touchez le bouton.</strong> Il copie le code de Xavier et ouvre le site de Poivre des Îles.</li>
+        <li><strong>Collez le code</strong> dans la case « Code Usager », puis cliquez sur « Entrer ». Laissez « Je suis Acheteur » coché.</li>
+        <li><strong>Choisissez vos épices</strong> parmi une centaine et payez par carte de crédit.</li>
+      </ol>
+    </div>
+    <div class="coupon">
+      <p id="titre-code">Le code magique de Xavier</p>
+      <output id="code" aria-labelledby="titre-code">qEn59!R26a</output>
+      <a class="bouton commander" href="https://www.financement.poivredesiles.com/login" target="_blank" rel="noopener">Copier et commander</a>
+      <button type="button" class="lien" id="copier">Copier seulement le code</button>
+      <p class="statut" role="status"></p>
+      <p class="limite">Vous avez jusqu'au <strong>22 janvier 2027</strong></p>
+    </div>
+  </section>
+
+  <section class="temoins">
+    <div class="cadre">
+      <h2>Ils ont tout vu</h2>
+      <div class="temoins-grille">
+        <figure><blockquote>J'ai déménagé trois fois. Laissez-moi partir.</blockquote><figcaption>Le vieux pot de cari</figcaption></figure>
+        <figure><blockquote>Avant, j'étais beige. Maintenant, on me prend en photo.</blockquote><figcaption>Une poitrine de poulet</figcaption></figure>
+        <figure><blockquote>On ne m'appelle plus. Je le vis bien.</blockquote><figcaption>La bouteille de ketchup</figcaption></figure>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="cadre">Campagne de financement volontaire de l'Harmonie Langevin, 2026-2027. Les commandes et les paiements se font sur le site de Poivre des Îles.</footer>
+
+<footer>
+  <div class="cadre">
+    <p>Témoignages inventés : les pots d'épices ne parlent pas. Les épices ne réparent pas un riz brûlé.</p>
+    <p>Pour vrai : campagne de financement volontaire de l'Harmonie Langevin, 2026-2027. Les commandes et les paiements se font sur le site de Poivre des Îles. Les épices seront livrées à l'école de Xavier à la fin de la campagne.</p>
+  </div>
+</footer>
 <script src="app.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 // Le site de Poivre des Îles n'accepte pas de code dans un lien : on le copie pour que l'acheteur le colle.
 const code = document.getElementById("code").textContent.trim();
-const statut = document.getElementById("statut");
+const statuts = document.querySelectorAll(".statut");
 
 // Copie immédiate, avant que le nouvel onglet prenne le focus (l'API Clipboard peut alors être refusée).
 function copierCode() {
@@ -17,12 +17,13 @@ function copierCode() {
 }
 
 function annoncer(ok) {
-  statut.textContent = ok
+  const message = ok
     ? "Code copié. Collez-le dans la case « Code Usager »."
     : "Le code n'a pas pu être copié. Notez-le avant de continuer.";
+  statuts.forEach((s) => (s.textContent = message));
 }
 
-document.getElementById("commander").addEventListener("click", () => annoncer(copierCode()));
+document.querySelectorAll(".commander").forEach((b) => b.addEventListener("click", () => annoncer(copierCode())));
 document.getElementById("copier").addEventListener("click", (e) => {
   annoncer(copierCode());
   e.currentTarget.focus();
