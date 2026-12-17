@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Encouragez Xavier | Harmonie Langevin</title>
+<meta name="description" content="Commandez des épices Poivre des Îles et aidez Xavier à payer son voyage avec l'Harmonie Langevin.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='12' cy='24' rx='8' ry='6' fill='%232c5545'/><path d='M18 24V3h3v21z' fill='%232c5545'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete cadre">
+  <div>
+    <h1>Encouragez Xavier et son harmonie</h1>
+    <p>Votre paprika date de l'an 2000 ? Ça tombe bien. Xavier vend des épices pour aller en compétition avec l'Harmonie Langevin en avril 2027. Vous sauvez votre souper, il fait son voyage, et personne n'a à vendre de chocolat.</p>
+  </div>
+  <img src="epices.webp" width="523" height="561" alt="Bouteilles et sachets d'épices Poivre des Îles">
+</header>
+
+<main class="cadre">
+<form id="commande" class="fiche" novalidate>
+  <section class="choix" aria-labelledby="titre-choix">
+    <div class="choix-haut">
+      <h2 id="titre-choix">Choisissez vos épices</h2>
+      <input type="search" id="recherche" placeholder="Chercher une épice" aria-label="Chercher une épice" autocomplete="off">
+    </div>
+    <div id="onglets" class="onglets" role="group" aria-label="Catégories"></div>
+    <div id="liste" class="liste" tabindex="-1"></div>
+  </section>
+
+  <section id="finir" class="finir" aria-labelledby="titre-finir" tabindex="-1">
+    <h2 id="titre-finir">Votre commande</h2>
+    <div id="resume"></div>
+    <div class="champ">
+      <label for="nom">Nom</label>
+      <input id="nom" name="nom" autocomplete="name" required aria-describedby="err-nom">
+      <p class="erreur" id="err-nom"></p>
+    </div>
+    <div class="champ">
+      <label for="courriel">Courriel</label>
+      <input id="courriel" name="courriel" type="email" autocomplete="email" required aria-describedby="err-courriel">
+      <p class="erreur" id="err-courriel"></p>
+    </div>
+    <input type="checkbox" name="botcheck" id="botcheck" class="piege" tabindex="-1" aria-hidden="true" autocomplete="off">
+    <p class="erreur" id="err-envoi" role="alert"></p>
+    <button class="bouton" id="envoyer">Envoyer ma commande</button>
+    <p class="note">Paiement par virement Interac. Les instructions s'affichent après l'envoi.</p>
+    <p class="note" id="avis-demo" hidden>Mode démonstration : aucun courriel n'est envoyé.</p>
+  </section>
+</form>
+
+<section id="merci" class="fiche merci" tabindex="-1" hidden>
+  <div>
+    <h2>Merci, <span id="merci-nom"></span> !</h2>
+    <p id="merci-texte"></p>
+    <div id="etape-interac" class="etape">
+      <h3>Payez par virement Interac</h3>
+      <p>Dans l'application de votre banque, envoyez un virement avec ces renseignements :</p>
+      <dl id="interac"></dl>
+      <p class="note">Le numéro de confirmation relie votre virement à votre commande. Notez ces renseignements avant de fermer la page.</p>
+    </div>
+  </div>
+  <div class="recu">
+    <h3>Votre commande</h3>
+    <div id="merci-resume"></div>
+    <button type="button" class="lien" id="recommencer">Faire une autre commande</button>
+  </div>
+</section>
+</main>
+
+<div class="barre" id="barre" hidden>
+  <p aria-live="polite"><strong id="barre-total"></strong> <span id="barre-nb"></span></p>
+  <a class="bouton" href="#finir">Commander</a>
+</div>
+
+<footer class="cadre">Campagne de financement volontaire de l'Harmonie Langevin, 2026-2027.</footer>
+<script src="produits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
