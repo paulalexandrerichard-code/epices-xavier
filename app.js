@@ -2,7 +2,7 @@
 // Vide = mode démonstration : le formulaire fonctionne, mais aucun courriel ne part.
 const CLE_WEB3FORMS = "05aad9fd-9bc5-48da-bf2c-73f437f9c88b";
 
-const INTERAC = { courriel: "paulalexandrerichard@gmail.com", question: "Quel groupe encouragez-vous ?", motDePasse: "harmonie" };
+const INTERAC = { courriel: "paulalexandrerichard@gmail.com", question: "Qui encouragez-vous ?", motDePasse: "Xavier" };
 
 const $ = (id) => document.getElementById(id);
 const argent = (n) => n.toLocaleString("fr-CA", { style: "currency", currency: "CAD" });
@@ -85,7 +85,7 @@ function montrerPaiement() {
     ["Montant", argent(total()), String(total())],
     ["Courriel du destinataire", INTERAC.courriel],
     ["Question de sécurité", INTERAC.question],
-    ["Réponse (en minuscules)", INTERAC.motDePasse],
+    ["Réponse de sécurité", INTERAC.motDePasse],
     ["Message", numero],
   ];
   $("interac").innerHTML = infos.map(([nom, valeur, copie = valeur]) =>
