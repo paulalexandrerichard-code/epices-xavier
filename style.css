@@ -30,20 +30,23 @@ h1 { font-size: clamp(2.5rem, 6.4vw, 5rem); color: var(--jaune); text-shadow: 0 
 .hero .statut { margin-top: .6rem; color: var(--jaune); }
 .hero :focus-visible { outline-color: var(--jaune); }
 .vedette { position: relative; display: grid; place-items: center; aspect-ratio: 1; }
-.vedette::before { content: ""; position: absolute; inset: 4%; border-radius: 50%; background: #fff; border: 12px solid var(--turquoise); }
-.vedette img { position: relative; width: 66%; height: auto; }
-.eclat { position: absolute; right: -3%; top: -3%; width: 42%; aspect-ratio: 1; display: grid; place-items: center; text-align: center; background: var(--rouge); color: #fff; font: 400 clamp(.8rem, 1.5vw, 1.15rem)/1.1 "Bowlby One", Impact, sans-serif; rotate: 10deg; clip-path: polygon(50% 0, 59% 13%, 72% 5%, 76% 20%, 92% 19%, 88% 34%, 100% 42%, 90% 53%, 98% 67%, 83% 71%, 82% 87%, 67% 84%, 58% 98%, 47% 87%, 33% 97%, 28% 82%, 12% 83%, 15% 67%, 1% 60%, 11% 48%, 2% 34%, 17% 29%, 18% 13%, 34% 16%); animation: eclat .6s .4s cubic-bezier(.2, 1.8, .5, 1) backwards; }
+.rond { width: 94%; aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 12px solid var(--turquoise); }
+.rond img { display: block; width: 100%; height: 100%; object-fit: cover; scale: 1.04; }
+.eclat { position: absolute; right: -4%; bottom: -5%; width: 38%; aspect-ratio: 1; display: grid; place-items: center; text-align: center; background: var(--rouge); color: #fff; font: 400 clamp(.8rem, 1.5vw, 1.15rem)/1.1 "Bowlby One", Impact, sans-serif; rotate: 10deg; clip-path: polygon(50% 0, 59% 13%, 72% 5%, 76% 20%, 92% 19%, 88% 34%, 100% 42%, 90% 53%, 98% 67%, 83% 71%, 82% 87%, 67% 84%, 58% 98%, 47% 87%, 33% 97%, 28% 82%, 12% 83%, 15% 67%, 1% 60%, 11% 48%, 2% 34%, 17% 29%, 18% 13%, 34% 16%); animation: eclat .6s .4s cubic-bezier(.2, 1.8, .5, 1) backwards; }
 .eclat strong { display: block; font-weight: 400; font-size: 2.3em; line-height: 1; color: var(--jaune); }
 @keyframes eclat { from { scale: 0; rotate: -60deg; } }
 
 .comparer { display: grid; grid-template-columns: 1fr 1fr; margin-block: clamp(3rem, 7vw, 5.5rem); }
 .comparer > div { padding: clamp(1.5rem, 4vw, 3rem); }
+.comparer img { display: block; width: 100%; height: auto; border-radius: 1rem; margin-bottom: 1.5rem; }
 .comparer ul { list-style: none; margin-top: 1.25rem; display: grid; gap: .7rem; font-size: 1.2rem; }
 .avant { background: #d5d7dc; color: #43464f; border-radius: 1.5rem 0 0 1.5rem; }
 .apres { background: var(--turquoise); border-radius: 1.5rem; scale: 1.04; rotate: -1.2deg; }
 
 .attendez { background: var(--jaune); padding-block: clamp(3rem, 7vw, 5rem); }
 .attendez h2 { font-size: clamp(2.1rem, 6vw, 4.4rem); color: var(--rouge); }
+.attendez .cadre { display: flow-root; }
+.attendez img { float: right; width: min(30%, 20rem); height: auto; margin-left: 2rem; }
 .attendez p { font-size: 1.25rem; margin: 1.25rem 0 1rem; }
 .attendez ul { padding-left: 1.3rem; display: grid; gap: .5rem; font-size: 1.35rem; font-weight: 700; }
 .attendez li::marker { content: "+  "; color: var(--rouge); }
@@ -75,6 +78,7 @@ footer p { max-width: 52rem; }
   .vedette { width: min(100%, 22rem); margin-inline: auto; }
   .eclat { right: 0; font-size: .85rem; }
   .apres { scale: 1; }
+  .attendez img { float: none; display: block; width: 12rem; margin: 0 auto 1.5rem; }
   .comparer { grid-template-columns: 1fr; }
   .avant { border-radius: 1.5rem 1.5rem 0 0; }
 }
